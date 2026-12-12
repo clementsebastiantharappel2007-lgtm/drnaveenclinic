@@ -150,8 +150,8 @@ export const team: TeamMember[] = [
   {
     name: 'Dr. Naveen Kodoth',
     role: 'Lead Dentist',
-    qualification: 'Qualification',
-    speciality: 'Speciality',
+    qualification: 'MDS',
+    speciality: 'Orthodontics and Dentofacial Orthopedics',
     image: images.leadDentist, // undefined → silhouette placeholder on the Team page
   },
   { name: 'Dentist name', role: 'Dentist', qualification: 'Qualification', speciality: 'Speciality' },

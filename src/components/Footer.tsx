@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Clock, MapPin, Phone, Star } from 'lucide-react';
+import { Clock, MapPin, MessageCircle, Phone, Star } from 'lucide-react';
 import { clinic } from '@/data/clinic';
 import { CallButton } from '@/components/CallButton';
 
@@ -41,6 +41,24 @@ export function Footer() {
             <Phone className="h-4 w-4 text-primary-300" aria-hidden="true" />
             {clinic.phoneDisplay}
           </a>
+          <div className="mt-2 flex items-center gap-2">
+            <a
+              href="tel:+918943401414"
+              className="flex items-center gap-2 text-sm font-semibold text-white hover:text-mint-200"
+            >
+              <Phone className="h-4 w-4 text-primary-300" aria-hidden="true" />
+              8943401414
+            </a>
+            <a
+              href="https://wa.me/918943401414"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Message us on WhatsApp"
+              className="text-[#25D366] transition-colors hover:text-[#52df83]"
+            >
+              <MessageCircle className="h-5 w-5" aria-hidden="true" />
+            </a>
+          </div>
           <p className="mt-2 flex items-center gap-2 text-sm text-primary-100">
             <Clock className="h-4 w-4 text-primary-300" aria-hidden="true" />
             {clinic.hours}
