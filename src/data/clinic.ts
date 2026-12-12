@@ -43,7 +43,8 @@ export type IconName =
   | 'sun'
   | 'wrench'
   | 'baby'
-  | 'cpu';
+  | 'cpu'
+  | 'zap';
 
 export const services: {
   name: string;
@@ -118,16 +119,22 @@ export const services: {
     icon: 'wrench',
   },
   {
-    name: "Children's Dentistry",
+    name: 'Pediatric Dentistry',
     description:
-      'Friendly, patient-centred care that helps children feel safe and build good habits early.',
+      'Gentle, child-friendly care that helps kids feel safe and build healthy habits early.',
     icon: 'baby',
   },
   {
-    name: 'Digital & Laser Scanning',
+    name: 'Digital Scanning',
     description:
-      'Modern digital imaging and laser technology for precise diagnosis and more comfortable treatment.',
+      'Modern digital imaging for precise diagnosis and a more comfortable experience.',
     icon: 'cpu',
+  },
+  {
+    name: 'Laser Dentistry',
+    description:
+      'Laser technology for gentle, precise treatment with less discomfort and faster healing.',
+    icon: 'zap',
   },
 ];
 

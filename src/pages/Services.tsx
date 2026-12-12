@@ -7,7 +7,7 @@ export default function Services() {
   return (
     <Page
       title="Dental Services"
-      description="Dental services in Kannur: check-ups, cleaning, fillings, root canals, braces, clear aligners, implants, crowns, whitening, extractions, children's dentistry and laser scanning."
+      description="Dental services in Kannur: check-ups, cleaning, fillings, root canals, braces, clear aligners, implants, crowns, whitening, extractions, pediatric dentistry, digital scanning and laser dentistry."
       eyebrow="Our services"
       heading="Complete dental care under one roof"
     >
@@ -19,12 +19,15 @@ export default function Services() {
         </p>
 
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {services.map((service) => {
+          {services.map((service, index) => {
             const Icon = serviceIcons[service.icon];
+            const isLastService = index === services.length - 1;
             return (
               <article
                 key={service.name}
-                className="reveal card group flex min-h-[280px] flex-col p-7 transition-all duration-300 hover:-translate-y-1 hover:border-primary-200 hover:shadow-lift"
+                className={`reveal card group flex min-h-[280px] flex-col p-7 transition-all duration-300 hover:-translate-y-1 hover:border-primary-200 hover:shadow-lift ${
+                  isLastService ? 'sm:col-start-2 lg:col-start-2' : ''
+                }`}
               >
                 <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-mint-100 text-primary-500 transition-colors group-hover:bg-primary-500 group-hover:text-white">
                   <Icon className="h-6 w-6" aria-hidden="true" />

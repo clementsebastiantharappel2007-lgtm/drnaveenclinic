@@ -14,6 +14,7 @@ import {
   Sun,
   Syringe,
   Wrench,
+  Zap,
   type LucideIcon,
 } from 'lucide-react';
 import type { IconName } from '@/data/clinic';
@@ -31,6 +32,7 @@ export const serviceIcons: Record<IconName, LucideIcon> = {
   wrench: Wrench,
   baby: Baby,
   cpu: Cpu,
+  zap: Zap,
 };
 
 export const miscIcons: Record<string, LucideIcon> = {
