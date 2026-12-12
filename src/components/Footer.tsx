@@ -77,7 +77,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="container-site flex flex-col items-center justify-between gap-2 py-5 text-xs text-primary-300 sm:flex-row">
+        <div className="container-site flex flex-col items-center justify-between gap-2 pb-24 pt-5 text-xs text-primary-300 sm:flex-row sm:py-5">
           <p>
             © {new Date().getFullYear()} {clinic.name}. All rights reserved.
           </p>
