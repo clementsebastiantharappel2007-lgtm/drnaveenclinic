@@ -52,6 +52,9 @@ export default function Team() {
                 <dd className="text-primary-700">{lead.speciality}</dd>
               </div>
             </dl>
+            <p className="mt-3 text-sm font-semibold text-primary-700">
+              35 Years of Experience
+            </p>
             <p className="mt-5 leading-relaxed text-primary-700">
               {lead.name} leads the clinic with a calm, explain-everything
               approach — so you always understand your treatment and feel in
