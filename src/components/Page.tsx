@@ -9,6 +9,7 @@ export function Page({
   title,
   description,
   heading,
+  subheading,
   eyebrow,
   children,
   showHero = true,
@@ -16,6 +17,7 @@ export function Page({
   title: string;
   description: string;
   heading?: string;
+  subheading?: string;
   eyebrow?: string;
   children: React.ReactNode;
   showHero?: boolean;
@@ -45,6 +47,11 @@ export function Page({
               <h1 className="mt-4 max-w-2xl font-display text-4xl font-semibold leading-[1.12] tracking-[-0.02em] text-primary-700 sm:text-5xl">
                 {heading ?? title}
               </h1>
+              {subheading && (
+                <p className="mt-3 max-w-xl text-base font-normal leading-relaxed text-primary-700 sm:text-lg">
+                  {subheading}
+                </p>
+              )}
             </div>
           </div>
         )}

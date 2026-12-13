@@ -435,6 +435,8 @@ export default function Home() {
   return (
     <Page
       title="Dentist in Kannur"
+      heading="Your Smile in Expert Hands"
+      subheading="30+ Years of Caring for Kannur"
       description="Dr. Naveen's Dental Centre in Talap, Kannur offers gentle, modern dental care — check-ups, cleaning, root canals, braces, implants and more. Rated 4.7 on Google. Call to book."
     >
       <Hero />
